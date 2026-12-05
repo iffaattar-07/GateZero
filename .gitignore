@@ -1,0 +1,16 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor folders and temp files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Build / video temp files
+*.mp4
+*.mov
+*.avi
+*.y4m
