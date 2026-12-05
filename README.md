@@ -1,10 +1,10 @@
-# Sieve
+# GateZero
 
 A minimalist browser-based arcade game where you route "data" packets through a rotating central gate while avoiding "malware" packets. Entirely standalone — 100% offline, no external dependencies, no CDNs, single file 11.2 KB.
 
 ## Project Name & Overview
 
-**Sieve** is a minimalist HTML5 Canvas game about filtering incoming packets. The player controls a rotating gate at the center of the screen, directing data packets through the opening while steering malware away from the core. The game tracks score, multiplier streaks, best score, and survival time. Built as a single `index.html` file weighing 11.2 KB, it runs entirely offline with zero network requests.
+**GateZero** is a minimalist HTML5 Canvas game about filtering incoming packets. The player controls a rotating gate at the center of the screen, directing data packets through the opening while steering malware away from the core. The game tracks score, multiplier streaks, best score, and survival time. Built as a single `index.html` file weighing 11.2 KB, it runs entirely offline with zero network requests.
 
 **Problem it solves**: Demonstrates how a complete, playable game can be delivered as a single self-contained HTML file with no external resources — ideal for environments with restricted connectivity, strict size constraints (under 100 KB), or no internet access.
 
@@ -165,7 +165,7 @@ All contributions must respect the core constraint: the entire packaged product 
 
 MIT License
 
-Copyright (c) 2026 Sieve
+Copyright (c) 2026 GateZero
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
