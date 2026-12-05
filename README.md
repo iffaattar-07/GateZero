@@ -1,4 +1,4 @@
-# Sieve
+# GateZero
 
 A minimalist browser-based arcade game where you route "data" packets through a rotating central gate while avoiding "malware" packets. Entirely standalone — 100% offline, no external dependencies, no CDNs, single file 11.2 KB.
 
