@@ -107,7 +107,7 @@ function draw(){
     if(st=='play'&&tm<7)T(matchMedia('(pointer:coarse)').matches?'drag to aim the gate':'move to aim the gate  (or a/d)',cx,cy+RR*u+52,13,'#fff','center',Math.min(1,(7-tm)/2)*.9)}
   if(st=='menu'){
     X.fillStyle='rgba(10,34,96,.66)';X.fillRect(0,0,w,h);const z=Math.min(u*.5,w*.16);
-    T('gatezero',cx,cy-u*.1,z,'#fff','center',1,1);
+    T('GateZero',cx,cy-u*.1,z,'#fff','center',1,1);
     T('let the data in. keep the malware out.',cx,cy+u*.02,Math.max(12,u*.045),LN,'center',.85);
     const ly=cy+u*.2,sp2=Math.min(u*.6,130),sz=Math.max(11,u*.04);
     [[0,'data'],[1,'malware'],[2,'key']].forEach((e,i)=>{const x=cx+(i-1)*sp2;gl(e[0],x,ly,8,t*(e[0]==1?4:0));T(e[1],x,ly+28,sz,LN,'center',.8)});
